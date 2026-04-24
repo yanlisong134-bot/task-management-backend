@@ -1,0 +1,24 @@
+{
+  "name": "task-management-backend",
+  "version": "1.0.0",
+  "description": "A RESTful task management backend built with Node.js, Express, MongoDB, and JWT authentication.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": ["nodejs", "express", "mongodb", "jwt", "rest-api", "backend"],
+  "author": "Yan Lisong",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
